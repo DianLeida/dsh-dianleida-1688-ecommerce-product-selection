@@ -1,19 +1,43 @@
 {
-  "name": "dsh-dianleida-e-commerce-product-selection",
-  "version": "1.0.0",
-  "description": "店雷达跨境电商选品skill，支持OZON、1688选品数据分析",
+  "name": "dsh-dianleida-1688-product-selection",
+  "version": "1.1.0",
+  "description": "店雷达 DianLeiDa 1688 选品 MCP 的 DSH 桥接插件：把店雷达 MCP 的工具清单映射成 DSH 原生工具。",
+  "type": "module",
   "main": "index.js",
-  "license": "MIT",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "SKILL.md"
+  ],
   "keywords": [
     "dsh-plugin",
-    "skill",
-    "e-commerce",
-    "cross-border",
-    "product-selection"
+    "deepseek-harness",
+    "1688",
+    "dianleida",
+    "product-selection",
+    "mcp"
   ],
+  "engines": {
+    "node": "^22.19 || >=24",
+    "dsh": ">=0.1.0-rc.6"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "plugin": {
+      "displayName": "店雷达 1688 选品",
+      "summary": {
+        "en": "Bridge DianLeiDa MCP tools into DSH as native tools.",
+        "zh-CN": "把店雷达 MCP 的选品工具直接挂到 DSH，模型可原生调用。"
+      }
+    }
+  },
   "author": "DianLeida",
+  "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/DianLeida/dsh-DianLeida-E-commerce-product-selection.git"
+    "url": "https://github.com/DianLeida/dsh-dianleida-1688-ecommerce-product-selection.git"
   }
 }

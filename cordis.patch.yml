@@ -1,2 +1,4 @@
-# dsh bundle patch
-plugins: []
+# dsh bundle patch —— 顶层必须是数组，插件按「包名」引用，不能用相对路径
+- insert:
+    - id: dianleida-1688
+      name: dsh-dianleida-1688-product-selection
