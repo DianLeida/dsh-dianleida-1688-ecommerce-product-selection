@@ -13,7 +13,7 @@ export const inject = ['tools']
 
 const DEFAULT_ENDPOINT = 'https://www.dianleida.net/mcp'
 const PROTOCOL_VERSION = '2025-06-18'
-const CLIENT_INFO = { name: 'dsh-dianleida-1688', version: '1.1.0' }
+const CLIENT_INFO = { name: 'dsh-dianleida-1688', version: '1.1.2' }
 
 class DldMcpClient {
   constructor({ endpoint, apiKey, timeout = 30000 }) {
