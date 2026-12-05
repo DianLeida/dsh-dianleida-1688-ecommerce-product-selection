@@ -56,7 +56,7 @@ profile 目录：Windows 为 `%USERPROFILE%\.dsh\profiles\<profile>`，macOS/Lin
 
 | 变量 | 说明 | 默认 |
 | --- | --- | --- |
-| `DIANLEIDA_MCP_URL` | 店雷达 MCP 的接入地址（每个账号独立，形如 `https://.../mcp/<你的key>`） | `https://www.dianleida.net/mcp` |
+| `DIANLEIDA_MCP_URL` | 店雷达 MCP 的接入地址（每个账号独立，形如 `https://.../mcp/<你的key>`） | `https://mcp.dianleida.net/mcp` |
 | `DIANLEIDA_API_KEY` | 需要 Bearer 鉴权时填的密钥 | 无 |
 
 密钥本身就是凭证，不要写进 `cordis.patch.yml`、日志或共享文件。
